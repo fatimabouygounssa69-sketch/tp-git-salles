@@ -1,1 +1,1 @@
-Votre reservation est confirmee.
+votre reservation est confirme par SMS.
